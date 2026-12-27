@@ -2,7 +2,7 @@
 
 **See which program on your Windows PC talks to whom, get warned when something looks odd, and manage Windows Firewall rules in plain sentences.**
 
-[Deutsche Anleitung](LIESMICH.md) · [Build from source](#build-from-source) · [Privacy](#privacy)
+[Deutsche Anleitung](LIESMICH.md) · [Build from source](#build-from-source) · [Privacy](#privacy) · Sister apps: [File Watch](https://github.com/MirkoHuth/File-Watch), [Process Watch](https://github.com/MirkoHuth/Process-Watch), [LAN Watch](https://github.com/MirkoHuth/LAN-Watch), [Defender Watch](https://github.com/MirkoHuth/Defender-Watch)
 
 ![Live view: programs on the left, their destinations on the internet and in the home network on the right](docs/screenshots/live.png)
 
@@ -39,7 +39,7 @@
 
 You need 64-bit Windows 10 or 11 with the Microsoft Edge WebView2 runtime, which Windows 11 already includes.
 
-1. Get `NetWatch.exe` from the Releases page, or [build it yourself](#build-from-source).
+1. Get `NetWatch.exe` from the [Releases page](https://github.com/MirkoHuth/Net-Watch/releases), or [build it yourself](#build-from-source).
 2. Start it and confirm the administrator prompt. Net Watch needs these rights to measure traffic per program and to change firewall rules.
 
 The EXE is not signed, so Windows SmartScreen may warn on first start.
