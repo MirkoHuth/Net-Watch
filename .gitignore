@@ -1,0 +1,17 @@
+# Fertige Programme gehören in die Releases
+/NetWatch*.exe
+quellcode/*.exe
+
+# Lokale Ablage
+/_to_delete/
+
+# Laufzeitdaten
+*.log
+*.wfw
+state.json
+
+# Editor und System
+.vs/
+.vscode/
+Thumbs.db
+desktop.ini

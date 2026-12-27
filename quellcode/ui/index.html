@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'nonce-__NONCE__'; style-src 'unsafe-inline'; img-src data:; connect-src 'self'">
+<title>Net Watch</title>
+<style>/*STYLE*/</style>
+</head>
+<body>
+<nav id="nav" aria-label="Sections">
+  <div class="brand"><svg viewBox="0 0 44 28" width="44" height="28" aria-hidden="true"><path class="s-dn" d="M2 7C9 7 11 21 18 21S27 7 34 7s6 5 8 7"/><path class="s-up" d="M2 21C9 21 11 7 18 7s9 14 16 14 6-5 8-7"/></svg><span>Net Watch</span></div>
+  <div id="navlist"></div>
+  <div class="navfoot">
+    <button id="fwstate" class="fwstate" data-go="firewall"></button>
+    <button id="lock" class="lock"></button>
+  </div>
+</nav>
+<main id="main" tabindex="-1">
+  <div id="banner"></div>
+  <section id="v-live" class="view live"></section>
+  <section id="v-conns" class="view" hidden></section>
+  <section id="v-apps" class="view" hidden></section>
+  <section id="v-map" class="view" hidden></section>
+  <section id="v-firewall" class="view" hidden></section>
+  <section id="v-alerts" class="view" hidden></section>
+  <section id="v-usage" class="view" hidden></section>
+  <section id="v-settings" class="view" hidden></section>
+</main>
+<aside id="drawer" hidden aria-label="Details"></aside>
+<dialog id="dialog"></dialog>
+<div id="tip" role="tooltip" hidden></div>
+<div id="toasts" role="status" aria-live="polite"></div>
+<script nonce="__NONCE__">/*WORLD*/</script>
+<script nonce="__NONCE__">/*APP*/</script>
+</body>
+</html>
